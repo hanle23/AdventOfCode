@@ -44,13 +44,3 @@ for permu in permutation:
 
 resList = list(res)
 print(sum(resList))
-
-
-
-
-        
-
-
-#print(format(9, 'o'))
-
-#print(inputList)
